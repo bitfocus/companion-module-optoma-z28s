@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "optoma-z28s",
+	"name": "optoma-z28s",
+	"shortname": "Z28S",
+	"description": "Turns Optoma Z28S and ZH400UST projectors on and off",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-optoma-z28s.git",
+	"bugs": "https://github.com/bitfocus/companion-module-optoma-z28s/issues",
+	"maintainers": [
+		{
+			"name": "William Viker",
+			"email": "william@bitfocus.io"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Optoma",
+	"products": ["Z28S", "ZH400UST"],
+	"keywords": ["Projector"]
+}
